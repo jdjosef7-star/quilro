@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://jdjosef7-star.github.io/quilro/sitemap.xml
