@@ -1,0 +1,12 @@
+# Quilro
+
+> Quilro is an expense tracker for iPhone. It logs payments automatically from bank texts, payment app alerts (iOS 27+) and Apple Pay taps through a Shortcut set up once, with no bank login, and shows a daily safe-to-spend limit. Free download, 7-day free trial, then yearly or lifetime.
+
+- [Home](https://quilro.app/)
+- [App Store](https://apps.apple.com/app/id6831504498)
+
+## Guides
+
+- [Expense tracker without bank login](https://quilro.app/expense-tracker-without-bank-login/): Track spending automatically without giving an app your bank password.
+- [Walnut for iPhone? SMS and UPI tracking on iOS](https://quilro.app/walnut-alternative-iphone/): Walnut is Android only. How bank and UPI texts can still be logged on iPhone.
+- [Apple Pay expense tracker](https://quilro.app/apple-pay-expense-tracker/): What Apple Wallet shows, what it leaves out, and how to log every tap.
